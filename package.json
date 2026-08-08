@@ -1,0 +1,31 @@
+{
+  "name": "file-organizer",
+  "version": "1.0.0",
+  "description": "CLI tool to organize files",
+  "keywords": [
+    "Node.js",
+    "CLI"
+  ],
+  "homepage": "https://github.com/Coffee-2-Go/goit-node-file-organizer#readme",
+  "bugs": {
+    "url": "https://github.com/Coffee-2-Go/goit-node-file-organizer/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Coffee-2-Go/goit-node-file-organizer.git"
+  },
+  "license": "MIT",
+  "author": "Coffee-2-Go",
+  "type": "module",
+  "main": "file-organizer.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "scan": "node file-organizer.js scan",
+    "duplicates": "node file-organizer.js duplicates",
+    "organize": "node file-organizer.js organize",
+    "cleanup": "node file-organizer.js cleanup",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
